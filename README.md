@@ -2,7 +2,26 @@
 
 **`Desenvolvedor`**
 
-Cursando Sistemas de informação na UFJF.
+🎓 Estudante de Sistemas de Informação na UFJF  
+💻 Interessado em desenvolvimento web e engenharia de software  
+
+Atualmente venho desenvolvendo projetos acadêmicos e pessoais para aprimorar minhas habilidades em desenvolvimento, principalmente na área de front-end.
+
+## Tecnologias que utilizo
+
+- JavaScript
+- TypeScript
+- React
+- HTML
+- CSS
+- Git
+
+## Atualmente estudando
+
+- Desenvolvimento web com React
+- Consumo de APIs REST
+- Boas práticas de organização de projetos
+- Estruturação de aplicações com TypeScript
 
 ---
 
