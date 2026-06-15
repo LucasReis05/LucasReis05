@@ -1,71 +1,42 @@
-# 💻 Lucas Reis
+# Olá! Eu sou o Lucas Reis 👋
 
-**`Desenvolvedor`**
+**`Desenvolvedor Front-end | Estudante de Sistemas de Informação`**
 
-🎓 Estudante de Sistemas de Informação na UFJF  
-💻 Interessado em desenvolvimento web e engenharia de software  
+🎓 Graduando em Sistemas de Informação na **Universidade Federal de Juiz de Fora (UFJF)**.
 
-Atualmente venho desenvolvendo projetos acadêmicos e pessoais para aprimorar minhas habilidades em desenvolvimento, principalmente na área de front-end.
-
-## Tecnologias que utilizo
-
-- JavaScript
-- TypeScript
-- React
-- HTML
-- CSS
-- Git
-
-## Atualmente estudando
-
-- Desenvolvimento web com React
-- Consumo de APIs REST
-- Boas práticas de organização de projetos
-- Estruturação de aplicações com TypeScript
+🤖 Atuo ativamente na programação e lógica da equipe de robótica de competição **Rinobot Team**.
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🛠️ Linguagens e Ferramentas
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="C++"
-    title="C++" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg"
-/>
+Tecnologias e ferramentas que utilizo nos meus projetos:
+
+<div style="display: inline-block"><br/>
+  <img align="center" alt="HTML5" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+  <img align="center" alt="CSS3" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+  <img align="center" alt="JavaScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+  <img align="center" alt="TypeScript" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+  <img align="center" alt="React" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+  <img align="center" alt="C++" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
+  <img align="center" alt="Java" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+  <img align="center" alt="Git" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+</div>
+
 <br/>
-<br/>
+
+---
+
+### 📊 Estatísticas do GitHub
+
+<div align="center">
+  <a href="https://github.com/LucasReis05">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LucasReis05&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+  </a>
+  <a href="https://github.com/LucasReis05">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasReis05&layout=compact&theme=dracula"/>
+  </a>
+</div>
+
+---
+*Conecte-se comigo no [LinkedIn](https://www.linkedin.com/in/lucas-reis-160835367/).*
