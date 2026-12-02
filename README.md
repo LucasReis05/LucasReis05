@@ -36,7 +36,7 @@
 
 <div align="center">
   <a href="https://github.com/LucasReis05">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=LucasReis05&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
+    <img height="180em" src="https://streak-stats.demolab.com/?user=LucasReis05&theme=dracula&locale=pt_BR"/>
   </a>
   <a href="https://github.com/LucasReis05">
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasReis05&layout=compact&theme=dracula"/>
